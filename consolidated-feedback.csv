@@ -1,0 +1,404 @@
+ID,Tester,Category,Type,Feature / Area,Description,Severity / Impact,Reproducibility,Cross-Tester Duplicate,Link / Context,Notes
+EF_001,Estifanos F.,Bug,Bug,Media Library,"While generating an image if a user addes one of the ""Prompt Enhancement"", after generating the image the application will make the system prompt used to generate the image visible to the user.",,Always,,"1) https://jam.dev/c/9ce007a8-171f-4658-9825-65cc2c19814a
+
+2) https://jam.dev/c/3a92e1dc-4a3b-4a1e-aab6-44ab9a582ed7",
+EF_002,Estifanos F.,Bug,Bug,Generate Images,"The Translate button fails to translate into Japanese, Korean, Chinese",,Always,Yes,https://jam.dev/c/6bb4151e-07ee-4720-a9be-f9cd1a0c7ae3,
+EF_003,Estifanos F.,Bug,Bug,Generate Images,"When i use the ""Localize"" button to localize it in to Korean and i translated the CTA to Arabic the system fails to use the arabic and just changes the CTA to korean",,Always,,https://jam.dev/c/04a9063a-112b-4354-8f87-bd119c6ea40c,
+EF_004,Estifanos F.,Bug,Bug,Generate Images,The arabic is not same at the one in the prompt,,Sometimes,,https://jam.dev/c/8dc9c10e-8276-45b7-a2d0-c847ea4d0a51,
+EF_005,Estifanos F.,Bug,Bug,Bulk Edit,The Bulk edit keeps running forever,,Always,,https://jam.dev/c/ba04550f-9c89-4a7a-8fff-bbf5e9d195ad,
+JP_001,Jelena P.,Bug,Bug,Generate Images,Image generation does not complete successfully in all cases,,Sometimes,,https://prnt.sc/oI6l1Fv_ynGL,
+JP_002,Jelena P.,Bug,Bug,Generate Images,Error message is not readable because it is partially outside the visible area,,Always,,https://prnt.sc/oI6l1Fv_ynGL,
+JP_003,Jelena P.,Bug,Bug,Generate Images,Error notification disappears before it can be read,,Always,,https://jumpshare.com/share/CXHsnR9nSaVqgPfzhNEf,
+JP_004,Jelena P.,Bug,Bug,Generate Images,Reference image is duplicated instead of being used as inspiration,,Always,Yes,https://jumpshare.com/share/KgmYj0uDNlxOjAMowgnU,
+JP_005,Jelena P.,Bug,Bug,Video (generate video),Video output does not follow prompt (color mismatch),,Sometimes,,,
+JP_006,Jelena P.,Bug,Bug,Video (generate video),Generated video contains unrealistic movement,,Sometimes,,https://storage.googleapis.com/10x-roas-v3/prod/5c4c5d4a-d6de-4dbc-8e23-ec5f89bb53d4/videos/609c46d4c36141058f46691d15651d3d.mp4?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=vertex%40roaspig1.iam.gserviceaccount.com%2F20260407%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260407T161411Z&X-Goog-Expires=3600&X-Goog-SignedHeaders=host&X-Goog-Signature=43967debfad69625e5cf585c4a184298aeec5acfd23793eb90bc83d8ed3e16d583100e0bfff1bfb008b3b3699003bcf08fca7cf27ac56f35383274bf345e5c00a79253be54802b133a657672fa90cd9c9a2c59979b1e874f8edd38bdd9539f364c13a5911b00dc1edcf5d232a9a954c5962ce8f264b3b00cafc080b6fbb54d4df81dbdcfdc411f920a29243f52914b2bacfae5ac66b9560266594e21a6a4a003eca9854b30a007c029dd9452a17b98ca36ec4b0569086e5e9f4581e9f92e4c7db4d0f3282d1df688cdc82291390dc54aca52d5da285f59a5ea012e1155060ce212fbe3763e885be40bc726a6bd16067939d841111dffad24d6e833c97e8fd5a0,
+JP_007,Jelena P.,Bug,Bug,Video (generate video),Video is generated even when input is not relevant,,Always,,,
+JP_008,Jelena P.,Bug,Bug,Video (generate video),Generated video contains unpleasant sound,,Once,,https://storage.googleapis.com/10x-roas-v3/prod/5c4c5d4a-d6de-4dbc-8e23-ec5f89bb53d4/videos/08e2d59aaed642039b14f5d136c84663.mp4?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=vertex%40roaspig1.iam.gserviceaccount.com%2F20260407%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260407T155503Z&X-Goog-Expires=3600&X-Goog-SignedHeaders=host&X-Goog-Signature=c6cc25e874d7cd741a7e43b5a09156b2ea033fad0b0c1ae6d17b78fb61c4ce4580c6333e4fc41ed65e21176833e0b85972b4bdb416f8f8495bba4b6a1c47c963013e79bf3552002467d343ff909ba8948736166e6f1e11457877195942e8e75a1220b0aa05dda7eb0fd50f6bc74656c62d8f776db79a303208fccc7129d352989a0bac559c70eed6393e01abc1e7d50d4aa0095afe97faca72c1b7396ec78ed0461c8d8afcff9f0f37771f34edb7e9f7ffcf1abfe4ffbb5aed3077574522b67d9af120faaf153a84a649e9f5a42a72da202fb1845857e36ecaa628696a0b99abac112a252dd14133e26bc67308dd6a392f5787cf1f95c7a05aa53ab6566c91b4,
+JP_009,Jelena P.,Bug,Bug,Video (mixer),Videos in Mixer history cannot be opened or downloaded,,Always,,,
+JP_010,Jelena P.,Bug,Bug,Video (subtitles),Subtitles cannot be generated for videos without audio,,Always,Yes,,
+JP_011,Jelena P.,Bug,Bug,Video (library),Download button in Media Library does not work as expected,,Always,Yes,https://jumpshare.com/share/6wnzi8CEtsV3UTuqboQ4,
+MK_001,Milena Kireva,Bug,Bug,Generate Video,Valid prompt is incorrectly blocked by safety system,,Always,,https://drive.google.com/file/d/1SRzRjlUPdqzspdl2l7X7j5kKzJzw0IsQ/view?usp=drive_link,
+MK_002,Milena Kireva,Bug,Bug,Hooks,Generated hooks are not relevant to the provided context,,Sometimes,Yes,https://prnt.sc/IUf6JoPGQ7FT,Cross-tester: overlaps similar item(s) from other testers.
+MK_003,Milena Kireva,Bug,Bug,Subtitles,Misleading success message despite errors,,Always,Yes,https://drive.google.com/file/d/1qXkhXq5MlEnrBEYZpZkFbJTOOEW2N-Rk/view?usp=drive_link,Cross-tester: overlaps similar item(s) from other testers.
+RS-004,Mones Ardehniri,Bug,Bug,Generate Image/Concept,Failed to generate concepts,,Always,,Status Code:422 Unprocessable Content,
+TD_001,Thomas Duringer,Bug,Bug,Generating Image Screen,"Bug Description:
+Clicking the ""Download"" button in the ""Image generation"" Area opens the image in a new browser tab instead of downloading the file.",,Always,Yes,No Usefull image can be provided,
+TD_002,Thomas Duringer,Bug,Bug,Generating Image Screen,"Bug Description:
+Clicking the ""Variation"" button triggers a loading indicator but does not produce any visible result or feedback.",,Always,,https://prnt.sc/r8SiGQ_xbLog,
+TD_003,Thomas Duringer,Bug,Bug,Generating Image Screen,"Bug Description:
+Clicking ""Translate"" (e.g. to German) shows a success message (""Translated to german""), but does not produce any visible change in the prompt or generated output.",,Always,Yes,https://prnt.sc/W6gbODDoMXXM,
+TD_004,Thomas Duringer,Bug,Bug,Generating Image Screen,"Bug Description:
+When the usage quota is exceeded, the system displays a raw API error message (429 RESOURCE_EXHAUSTED) directly to the user.",,Always,,https://prnt.sc/1WpmquF5bKqL,
+TD_005,Thomas Duringer,Bug,Bug,Generating Image Screen,"Bug Description:
+When using a reference image and a prompt (e.g. ""Place a Tiger in the hallway""), the generated result does not reflect the prompt and only reproduces the reference image.",,Always,Yes,https://prnt.sc/_H9Q4kzaz3T-,
+TD_006,Thomas Duringer,Bug,Bug,Left Menue,"Clicking the ""Settings"" button (bottom left) shows visual feedback but does not open any visible menu or panel.",,Always,,https://prnt.sc/x6MFEG2NntDe,
+TD_007,Thomas Duringer,Bug,Bug,Generate Video Section,"Filter buttons (e.g. ""All"", ""Images"", ""Videos"") do not show a pointer cursor on hover, even though they are clickable.",,Always,,https://prnt.sc/Q297xSHnhNEk,
+TD_008,Thomas Duringer,Bug,Bug,Library,"Clicking the ""Download"" button in the Media Library opens the asset in a new browser tab instead of downloading the file.",,Always,Yes,https://prnt.sc/AI0w1CqHd4oN,
+TD_009,Thomas Duringer,Bug,Bug,User Settings Section,"Updating the profile photo causes the uploaded image to disappear and the default letter avatar (""T"") to appear instead.",,Always,Yes,https://prnt.sc/iBSqCOktaeZT,
+TD_010,Thomas Duringer,Bug,Bug,Hook Video generation,"Description:
+The generated hook video does not match the provided prompt and uploaded reference photo. Instead of generating content related to the prompt, a generic animation (door opening) is shown.",,Always,,https://prnt.sc/8InQVIwd3SIb,
+TD_011,Thomas Duringer,Bug,Bug,Library,Dragging files into a folder is visually suggested by the UI but does not actually work.,,Always,,https://prnt.sc/ba2Pu3sH7bKb,
+TD_012,Thomas Duringer,Bug,Bug,Generate Image Section,"Description:
+After deleting a generated image, a placeholder (grey tile with exclamation mark) remains instead of removing the item completely.",,Always,,https://prnt.sc/znKQNE_ZX4DF,
+TD_013,Thomas Duringer,Bug,Bug,Brand DNA Section,Brand DNA extraction succeeds with invalid URL input,,Always,Yes,https://prnt.sc/LIAwh5ZRUXxE,
+TD_014,Thomas Duringer,Bug,Bug,Brand DNA Section,Brand DNA extraction generates and saves invalid data from non-valid URL input,,Always,Yes,https://prnt.sc/3hWX87cuqPD9,
+TD_015,Thomas Duringer,Bug,Bug,Brand DNA Section,"he Brand DNA extraction feature produces invalid, nonsensical, or malformed outputs across multiple fields when provided with invalid or insufficient input.",,Always,Yes,https://prnt.sc/kjbcy4k26Kkp,
+yb_001,Yunus,Bug,Bug,profile page,"Even though I did something on the main page that didn't require any credits, 10 credits were lost.",,Always,,https://frontend-production-111c.up.railway.app/settings?tab=profile,
+yb_002,Yunus,Bug,Bug,profile page,"My profile name has an extra word ""Name"" in front of it. WHEN YOU DON'T ADD LAST NAME",,Always,,https://frontend-production-111c.up.railway.app/settings?tab=profile,
+yb_003,Yunus,Bug,Bug,Recent Activity (section),"When I try to view the images I created, the images are temporarily not showing up.",,Sometimes,,https://frontend-production-111c.up.railway.app/,
+yb_004,Yunus,Bug,Bug,Media Library (section),"When I try to rename an image, instead of displaying the exact name, it displays the name used on the server, for example (apple.png)",,Always,,https://frontend-production-111c.up.railway.app/media-library,
+yb_005,Yunus,Bug,Bug,Settings (brand),"I want to use my brand in AI services, but when I enter my brand, the brand disappears when I use one AI service.",,Always,,https://frontend-production-111c.up.railway.app/settings?tab=brand,
+yb_006,Yunus,Bug,Bug,profile page,"If the first and second names of the profile are changed, the profile ram will not load and it will show failed to update.",,Sometimes,,https://frontend-production-111c.up.railway.app/settings?tab=profile,
+yb_007,Yunus,Bug,Bug,Media Library,"If I make the type, status, status, update, size in the column invisible and reload the web page, the changes return to their original state.",,Always,,https://frontend-production-111c.up.railway.app/media-library,
+yb_008,Yunus,Bug,Bug,profile page,"When I log out of my account, my profile picture disappears.",,Always,Yes,https://frontend-production-111c.up.railway.app/forgot-password,
+yb_009,Yunus,Bug,Bug,Subtitles section,This section is not reponaive and it doesn't look good or comfortable in this condition.,,Always,,https://frontend-production-111c.up.railway.app/subtitles,
+yb_010,Yunus,Bug,Bug,Subtitles section,"The website doesn't have audio, but when you go to the subtitles section and upload the video created there, it suddenly becomes complete, which is incomprehensible.",,,,https://frontend-production-111c.up.railway.app/subtitles,
+JP_I01,Jelena P.,UX / Confusion,Confusion,Generate Images + Video,Models do not have explanations — no description of what each model does or how outputs differ. Affects both image and video generation (same issue confirmed for video in JP_I15).,High,,Yes,https://jumpshare.com/share/Y27RjHURP6FjDVcDDG9i,
+JP_I03,Jelena P.,UX / Confusion,Confusion,Generate Images + Video,No guidance on how to write effective prompts. New users have no idea what kind of input is expected or how detailed it should be. Same issue applies to video generation (see JP_I16).,High,,Yes,https://jumpshare.com/share/vUtH3uVbrKydjjWwVmxa,
+JP_I05,Jelena P.,UX / Confusion,Confusion,Generate Images,AI Prompt Tools not understandable,High,,,,
+JP_I06,Jelena P.,UX / Confusion,Confusion,Generate Images,Localize feature unclear and slow,Medium,,,,
+JP_I08,Jelena P.,UX / Confusion,Confusion,Generate Images,Prompt changes without user awareness,High,,Yes,,
+JP_I14,Jelena P.,UX / Confusion,Confusion,Credits section,Credit usage unclear,High,,,,
+JP_I22,Jelena P.,UX / Confusion,Confusion,Mixer,Transition options not immediately visible,Medium,,,https://jumpshare.com/share/5PlUtrMUKnhndVh2H4Sy,
+JP_I26,Jelena P.,UX / Confusion,Confusion,Subtitles,Subtitles require audio but not clearly explained,Medium,,Yes,,
+JP_I27,Jelena P.,UX / Confusion,Confusion,Brand,Confusion about using real brands,High,,,https://jumpshare.com/share/nhp54kyGHpRbTjjVEDIt,
+MK_I01,Milena Kireva,UX / Confusion,Confusion,Generate video,Error message for blocked prompts is too generic and does not explain how to fix the issue.,Medium,,Yes,,Cross-tester: overlaps similar item(s) from other testers.
+RS-111,Mones Ardehniri,UX / Confusion,Confusion,AI Prompt Tools Section,"The functionality and expected outcome of ""AI Prompt Tools"" (Variation, Translate, Localize, Concepts) are unclear. There is no explanation of what each option does.",Medium,,Yes,,"Cross-tester: overlaps similar item(s) from other testers. Add tooltips, short descriptions, or onboarding hints to clarify how each tool affects the prompt."
+RS-112,Mones Ardehniri,UX / Confusion,Confusion,Prompt Enhancement Options,"Options like ""UGC/Amateur"", ""Nighttime"", ""Product Shot"", etc., are presented without clear explanation of their impact on output.",Medium,,Yes,,Cross-tester: overlaps similar item(s) from other testers. Users may not understand how these options influence the generated image. Consider adding previews or explanations.
+RS-114,Mones Ardehniri,UX / Confusion,Confusion,Reference Image Clarity,It is not clear whether the reference image is for generating new images or improving existing ones.,Medium,,Yes,,"Cross-tester: overlaps similar item(s) from other testers. Clarify the purpose of this feature with a short description (e.g., ""Use as style reference"")."
+RS-118,Mones Ardehniri,UX / Confusion,Confusion,Generate Images / Advanced Settings,"The ""Advanced"" section is not visually prominent and is easy to miss. It took time to discover it, and its collapsed state does not clearly indicate its importance or content.",Medium,,,,"Consider improving visibility using stronger visual cues (icon, highlight, label like ""Advanced Settings"") or expanding it by default if it contains important options."
+RS-120,Mones Ardehniri,UX / Confusion,Confusion,Generate Concepts / Modal,"The purpose of this modal is not immediately clear. It is unclear what kind of ""concepts"" will be generated and how they relate to image generation.",Medium,,,,"Add a short description or subtitle explaining the outcome (e.g., ""Generate creative directions for your image prompts"")."
+RS-122,Mones Ardehniri,UX / Confusion,Confusion,Pain Points Section,"The ""Pain Points"" field is unclear in this context. Users may not understand why pain points are needed for generating image concepts.",High,,,,"Clarify purpose or rename it (e.g., ""Key Challenges"" or ""Messaging Focus"") with explanation."
+RS-128,Mones Ardehniri,UX / Confusion,Confusion,Duration Slider,"The duration slider does not clearly communicate the impact of duration on output (e.g., cost, rendering time, quality).",Medium,,,,Add helper text explaining duration effects.
+RS-133,Mones Ardehniri,UX / Confusion,Confusion,Hook Generator / Context Fields,"Fields like ""Context About the Offer"" and ""Guidelines"" are not clearly explained in terms of how they influence the output.",Medium,,Yes,,Cross-tester: overlaps similar item(s) from other testers. Add tooltips or examples to clarify expected input.
+RS-135,Mones Ardehniri,UX / Confusion,Confusion,Hook Generator / Duration Control,"The duration slider is visible but does not explain how duration affects the generated output (e.g., hook length, pacing, or structure).",Medium,,,,"Add helper text to explain impact (e.g., ""Shorter duration = faster, punchier hooks"")."
+RS-136,Mones Ardehniri,UX / Confusion,Confusion,Hook Generator / Iterations per Prompt,"The meaning of ""Iterations per Prompt"" is unclear. Users may not understand what changes between iterations or why they should increase it.",High,,Yes,,"Cross-tester: overlaps similar item(s) from other testers. Add tooltip or description (e.g., ""Generate multiple variations of each prompt"")."
+RS-137,Mones Ardehniri,UX / Confusion,Confusion,Hook Generator / Brand Knowledge Toggle,"The ""Include Brand Knowledge"" option is unclear and lacks context. It is not obvious what data is used or how it affects results.",High,,,,"Clarify source (e.g., settings, brand profile) and impact on generated hooks."
+RS-139,Mones Ardehniri,UX / Confusion,Confusion,Hook Generator / Bulk Paste Feature,"The ""Bulk Paste"" option is present but not explained, making it unclear how users should format or use it.",Medium,,,,"Add instruction (e.g., ""Paste multiple prompts separated by line breaks"")."
+RS-140,Mones Ardehniri,UX / Confusion,Confusion,Hook Generator / Concepts Integration,"The ""Generate Concepts"" option is present but its relationship with video prompts is unclear.",Medium,,,,Clarify whether it auto-fills prompts or generates ideas separately.
+RS-143,Mones Ardehniri,UX / Confusion,Confusion,Video Mixer / Initial Understanding,The purpose of the Video Mixer is not immediately clear for first-time users. The concept of combining clips into permutations is not well explained.,High,,,,"Add a short explanation or onboarding (e.g., ""Create multiple video variations by combining clips across story steps"")."
+RS-144,Mones Ardehniri,UX / Confusion,Confusion,Video Mixer / Story Pipeline Structure,"Sections like ""Opening"", ""Product Showcase"", ""Features"", etc., are visible but lack explanation about how they work together.",High,,,,Add tooltips or labels explaining each stage of the pipeline.
+RS-146,Mones Ardehniri,UX / Confusion,Confusion,Video Mixer / Hard Cut Option,"The ""Hard Cut"" label is shown but not explained, making it unclear how it affects transitions between clips.",Medium,,,,"Add explanation (e.g., ""No transition between clips"")."
+RS-147,Mones Ardehniri,UX / Confusion,Confusion,Video Mixer / Output Logic,"The system mentions generating combinations, but it is not clear how many outputs will be created or based on what logic.",High,,,,"Show expected number of outputs dynamically (e.g., ""You will generate 12 variations"")."
+RS-150,Mones Ardehniri,UX / Confusion,Confusion,Subtitles / Step Flow,"The step-by-step flow (Select Videos → Transcribing → Edit → Destination → Burning → Complete) is clear and well-structured, but lacks explanation for each step.",Medium,,,,Add short descriptions or tooltips for each step to clarify what happens in each stage.
+TD_104,Thomas Duringer,UX / Confusion,Confusion,Dashboard,"Feature: Email Verification Banner
+
+Description:
+The ""Resend verification email"" action works correctly, but lacks standard interaction feedback (e.g. pointer cursor on hover).
+
+Type:
+Improvement
+
+Impact:
+Medium
+
+Notes:
+Although the functionality works, the lack of visual feedback makes it unclear that the element is clickable, which may reduce user interaction.",High,,,,
+TD_105,Thomas Duringer,UX / Confusion,Confusion,Dashboard,"Feature: General UI / Interaction Feedback
+
+Description:
+Multiple interactive elements (e.g. ""Start Generating"", ""Resend verification email"") do not provide standard visual feedback such as a pointer cursor on hover.
+
+Type:
+Improvement
+
+Impact:
+High
+
+Notes:
+This creates uncertainty about what is clickable and reduces overall usability. Consistent",High,,,,
+TD_106,Thomas Duringer,UX / Confusion,Confusion,Generate Images Page,"Feature: Image Generation
+
+Description:
+The system appears to automatically correct or reinterpret prompts (e.g. ""read sneaker"" → ""red sneaker"") without notifying the user.
+
+Type:
+Improvement
+
+Impact:
+High
+
+Notes:
+Lack of transparency may confuse users or lead to unexpected results.",Medium,,Yes,,
+TD_107,Thomas Duringer,UX / Confusion,Confusion,Generate Images Page,"Feature: Image Generation
+
+Description:
+There is no clear way to reset or start a new generation flow after an image is created.
+
+Type:
+Improvement
+
+Impact:
+Low
+
+Notes:
+A reset or ""new generation"" action could improve usability.",Low,,,,
+TD_108,Thomas Duringer,UX / Confusion,Confusion,Generate Images Page,"Feature: Image Generation
+
+Description:
+When generating from a text-only nonsense prompt, the output does not preserve the full input sequence. Parts of the entered string are omitted or altered in the generated result. For example putting 86786 in the textfield an click generate it produces a picture of a piece of paper and the numbers ""67786""
+
+Type:
+Improvement
+
+Impact:
+Medium
+
+Notes:
+This reduces transparency between user input and generated output. If prompt text is intentionally interpreted rather than reproduced exactly, the system should make that behavior clearer to the user.",Medium,,,,
+TD_109,Thomas Duringer,UX / Confusion,Confusion,Generate Images Page,"Feature: Image Generation UI
+
+Description:
+The ""Current Generation"" image does not show a pointer cursor on hover, while images in the ""Generation History"" section do.
+
+Type:
+Confusion
+
+Impact:
+Medium
+
+Notes:
+This creates inconsistent interaction feedback and may lead users to believe that the current image is not clickable, even if it is.",Medium,,,,
+TD_110,Thomas Duringer,UX / Confusion,Confusion,Generate Images Page,"Feature: Image Generation / Prompt Enhancement
+
+Description:
+When using vague or nonsensical prompts, the system generates default content (e.g. a human portrait with UGC/Amateur selected) without explaining why.
+
+Type:
+Confusion
+
+Impact:
+Medium
+
+Notes:
+Users may not understand how the system interprets prompts or why certain outputs are generated, especially when using enhancement presets.",Medium,,,,
+TD_111,Thomas Duringer,UX / Confusion,Confusion,Generate Images Page,"Feature: Image Generation
+
+The generated image does not fully reflect complex environmental prompts (e.g. ""Red Horse in a hurricane"" — horse generated, hurricane elements absent). Confirmed across multiple tests (TD_111, TD_112, TD_113): complex scene conditions are consistently overridden by subject and style preset. No transparency about this behavior.",Medium,,,https://prnt.sc/_DexdlWmP2YA,TD_112 covers style-preset override angle; TD_113 was a duplicate summary of the same observation — merged here.
+TD_112,Thomas Duringer,UX / Confusion,Confusion,Image Generation / Prompt Enhancement,"Feature: Image Generation / Prompt Enhancement
+
+Description:
+The system does not fully represent complex environmental conditions from the prompt (e.g. ""hurricane""), even when clearly specified. Additionally, enabling enhancements like ""Nighttime"" appears to further override or dominate the original prompt.
+
+Type:
+Improvement
+
+Impact:
+High
+
+Notes:
+The model seems to prioritize subject clarity and enhancement presets over complex scene conditions, which reduces prompt fidelity. Users may not understand how enhancements influence or override the original prompt.",Medium,,,https://prnt.sc/1zkLCgN6BhuL,
+TD_114,Thomas Duringer,UX / Confusion,Confusion,Image Generation,"Feature: AI Prompt Tools / Translate
+
+Description:
+The purpose and effect of the ""Translate"" function is unclear (e.g. whether it updates the prompt, regenerates the image, or affects future generations).
+
+Type:
+Confusion
+
+Impact:
+Medium
+
+Notes:
+Even when the action is triggered, the expected outcome is not clearly communicated to the user.",High,,,https://prnt.sc/W6gbODDoMXXM,
+TD_115,Thomas Duringer,UX / Confusion,Confusion,Image Generation,"Feature: Image Generation / Prompt Interpretation
+
+Description:
+When entering a text-based prompt such as ""Write a letter with the Text 'German Tiger'"", the system generates a visual poster instead of structured text content.
+
+Type:
+Confusion
+
+Impact:
+High
+
+Notes:
+The system interprets text instructions as visual design rather than actual text generation.",Medium,,,https://prnt.sc/qq1HX9Nx_3hr,
+TD_116,Thomas Duringer,UX / Confusion,Confusion,Image Generation,"Description:
+Changing only the aspect ratio (e.g. from 4:3 to 9:16) results in completely different image concepts rather than consistent variations of the same prompt.
+
+Type:
+Improvement
+
+Impact:
+High
+
+Notes:
+The system appears to reinterpret the prompt when the aspect ratio changes, instead of preserving the core concept. This leads to inconsistent results and reduces predictability for users.",Medium,,,https://prnt.sc/cLqj_1pXn8lr,
+TD_117,Thomas Duringer,UX / Confusion,Confusion,Image Generation,"Notes:
+Providing exact pixel dimensions or a tooltip explanation would help users understand the impact of this setting.",High,,,https://prnt.sc/A6ho_Cvo1NO1,
+TD_119,Thomas Duringer,UX / Confusion,Confusion,Mixer,"Description:
+After video generation is completed, there is no clear way to access or play the generated video.
+
+Steps to Reproduce:
+1. Create a video via Mixer
+2. Wait until generation completes
+3. Observe the result screen
+
+Expected Result:
+- Direct access to the generated video (play button or preview)
+- Clear indication where the video is stored
+- Optional: auto-redirect to Media Library
+
+Actual Result:
+- Only a ""Done"" status is shown
+- No direct playback option
+- No navigation guidance to the generated video
+
+Impact:
+Users may believe the video was not generated or get confused about where to find it
+
+QA Notes:
+This significantly breaks the user flow after generation",High,,,https://prnt.sc/BD3r-4UQDqn9,
+TD_120,Thomas Duringer,UX / Confusion,Confusion,Overview,"Description:
+The ""Recent Activity"" list appears clickable but provides no interaction or navigation.",Medium,,Yes,https://prnt.sc/WKgLoRAJuRHD,
+TD_121,Thomas Duringer,UX / Confusion,Confusion,Media Library,"Type: UX Improvement (Navigation clarity)
+
+Description:
+Clicking ""Library"" in the sidebar while inside a folder does not navigate back to the root level, which may be unintuitive for users.
+
+Suggestion:
+Consider resetting the view to the root Media Library when clicking ""Library"" in the sidebar, or clarify navigation behavior.",Medium,,,https://prnt.sc/ph49TBlAGn5i,
+TD_122,Thomas Duringer,UX / Confusion,Confusion,Media Library,"Type: UX Improvement (Save behavior clarity)
+
+Description:
+Edits to fields like ""AI Description"", ""Notes"", and ""Tags"" are saved automatically when leaving the input field, but there is no clear indication of this behavior.
+
+Expected Result:
+Users should clearly understand when changes are saved, either by:
+- a visible Save button
+- or a clear auto-save indicator (e.g. ""Saved"" message)
+
+Actual Result:
+Changes are saved silently on blur, without confirmation or explanation
+
+Impact:
+Creates uncertainty about whether data is saved, reducing user confidence
+
+QA Notes:
+Consider adding explicit feedback (e.g. ""Saved"") or a Save button to improve clarity",High,,,https://prnt.sc/M3S9fxTrqtNE,
+TD_123,Thomas Duringer,UX / Confusion,Confusion,Generate Video,"Description:
+When the model dropdown is open, using the mouse scroll wheel scrolls the page instead of the dropdown list.
+
+Expected Result:
+Scrolling with the mouse wheel while hovering over the dropdown should scroll within the dropdown options.
+
+Actual Result:
+The entire page scrolls instead of the dropdown list.
+
+Impact:
+Breaks expected UI behavior, slows down interaction, and reduces usability—especially with long option lists.
+
+QA Notes:
+Dropdown should capture scroll focus when open or when hovered.",High,,,https://prnt.sc/-MuI98UZj6qy,
+yb_I01,Yunus,UX / Confusion,Confusion,Setting (meta upload),Using curly braces is causing some inconvenience and complexity.,Medium,,,https://frontend-production-111c.up.railway.app/settings?tab=meta-upload,
+yb_I02,Yunus,UX / Confusion,Confusion,Subtitles section,"Since I can't create videos with audio directly from the website, adding subtitles at the beginning would be confusing.",Medium,,Yes,https://frontend-production-111c.up.railway.app/subtitles,
+EF_I01,Estifanos F.,Improvement,Improvement,Generate video,It would be really helpful as a user if i can see which models i used to generate a video on Generation history section. A simple Tag showing which model would be very helpful escpecially if i have a lot of videos i generated.,Medium,,,https://jam.dev/c/c9f03857-a24a-4fc3-87fd-147ac87d67f1,
+EF_I02,Estifanos F.,Improvement,Improvement,Generate video,"When a video is being generated the words on the ""Current Generation"" section looks out of place either place progress bar between ""Progress"" and the percentage on the other side or just show a progress bar alone.",Low,,,https://jam.dev/c/e22a70b7-12f8-4b1f-a294-63d40817afe5,
+EF_I03,Estifanos F.,Improvement,Improvement,Media Library,After selecting a video i generated when i hit  download i expect it to download automatically but currently it opens it in a new tab and i have to go there a click download as well.,Low,,Yes,https://jam.dev/c/bda9f70a-61ab-4ee3-aa3a-992c9f93724d,Functionally a bug (download opens new tab) — filed in Improvement Suggestions sheet
+EF_I04,Estifanos F.,Improvement,Improvement,Generate Image,When using the Image Generation after writing a prompt  in English that has a CTA i used the translate button to translate to different languages but i couldn't go back to English i had to write or paste it all over again.,Medium,,,,
+EF_I05,Estifanos F.,Improvement,Improvement,Media Library,"Giving the videos or the images generated a status is a very good feature but i fear it is hidined in to many layers unless a user goes to media library, clicks details, and sees Status i dont think a user would pick up on that feature that easily.",Low,,,,
+JP_I02,Jelena P.,Improvement,Improvement,Generate Images,Dropdown usability issue when selecting model,Medium,,,,
+JP_I04,Jelena P.,Improvement,Improvement,Generate Images,Prompt Enhancement options not clearly visible,Medium,,Yes,,
+JP_I07,Jelena P.,Improvement,Improvement,Generate Images,Multiple AI tools running without clear feedback,Medium,,,,
+JP_I09,Jelena P.,Improvement,Improvement,Generate Images,No progress indicator during image generation,High,,Yes,,
+JP_I10,Jelena P.,Improvement,Improvement,Generate Images,Images generated all at once instead of progressively,Medium,,,https://jumpshare.com/share/uF20jpCNBIihwtwqz663,
+JP_I12,Jelena P.,Improvement,Improvement,Generate Images,Slow upload of reference image,Low,,,,
+JP_I13,Jelena P.,Improvement,Improvement,Overview,First impression of the platform unclear,Medium,,,,
+JP_I17,Jelena P.,Improvement,Improvement,Video,Generation takes longer than expected,Medium,,,,
+JP_I19,Jelena P.,Improvement,Improvement,Video,Aspect ratio issues (9:16),High,,,https://storage.googleapis.com/10x-roas-v3/prod/5c4c5d4a-d6de-4dbc-8e23-ec5f89bb53d4/videos/15e83655518f4e7cb26d9aa3b8e8d19a.mp4?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=vertex%40roaspig1.iam.gserviceaccount.com%2F20260407%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260407T160642Z&X-Goog-Expires=3600&X-Goog-SignedHeaders=host&X-Goog-Signature=52ec6e29b9ac75fd61368de7c473411099c1778650ae1a65c6bc68516516eff22220c1f8973d25be6c7bb60ceb2f28d00ced01ae7158606c1602825aa063def2a1eb20e779a023e15b9a595d47da5fee068d6220db371cdb1726ef5876e47d82e35cc47c9ddb571a505555152b140c14a3be476dc043d407760c94074bde04df991605cfad647fee1d96bf2f95361a009d6264992e5e919dcaef8dbeea99b989c6df1b17b3b30b116868e4751433459528a7fbd05cca28012e556fb3194ce2f42bcf2fac36d5167d1effb4eba4b024d132b013c45664ea70ace13421afb896d490e289866553d95fd9a590889033a7f27f724c4852826ccac229024f22152a59,
+JP_I21,Jelena P.,Improvement,Improvement,Hooks,Output does not meet expectations of “hook”,Medium,,,,
+JP_I24,Jelena P.,Improvement,Improvement,Media Library,No full-screen preview option,Medium,,,,
+JP_I25,Jelena P.,Improvement,Improvement,Media Library,Slow navigation between pages,Medium,,,,
+JP_I28,Jelena P.,Improvement,Improvement,Brand,No clarification on legal usage,High,,,,
+JP_I29,Jelena P.,Improvement,Improvement,General,Lack of onboarding or guidance,High,,Yes,,
+RS-108,Mones Ardehniri,Improvement,Improvement,Overview Dashboard (Empty State),"The dashboard appears mostly empty when the user first enters the platform, with minimal guidance on what to do next. Aside from a single CTA (""Start Generating""), there is little contextual information or onboarding support. This can make the experience feel unclear and inactive.",Medium,,,,
+RS-109,Mones Ardehniri,Improvement,Improvement,Generate Images / Empty State,The generation history section is empty with only a placeholder message. There are no sample outputs or previews to help users understand what kind of results they can expect.,High,,,,Showing sample generated images or templates can significantly improve user confidence and activation rate.
+RS-110,Mones Ardehniri,Improvement,Improvement,Generate Images + Video / Prompt Input,"The prompt input field lacks guidance, suggestions, or examples across both image and video generation. Users may not know how to structure prompts for best results. (RS-126 merged here — same issue confirmed for video generation.)",Medium,,Yes,,"Cross-tester: overlaps similar item(s) from other testers. Consider adding prompt suggestions, auto-complete, or example prompts (similar to NotebookLM) to guide users. RS-126 merged: identical observation for video generation."
+RS-113,Mones Ardehniri,Improvement,Improvement,Reference Image Placement,"The ""Reference Image"" upload section is placed at the bottom and is not very visible or easily accessible.",Medium,,,,"If this is a key feature, it should be more prominent and positioned closer to the main prompt input."
+RS-115,Mones Ardehniri,Improvement,Improvement,Number of Images Control,"The number of images is controlled via a slider, which is not very precise or visible. Users may not clearly understand the selected value.",Medium,,,,Replace or enhance with stepper (+ / - buttons) and numeric display for better usability.
+RS-116,Mones Ardehniri,Improvement,Improvement,Overall Guidance / Onboarding,The screen lacks onboarding guidance for first-time users. There is no explanation of how to go from prompt → generation → result.,High,,Yes,,"Cross-tester: overlaps similar item(s) from other testers. Adding a short tutorial, guided steps, or helper text would significantly reduce friction and improve usability."
+RS-117,Mones Ardehniri,Improvement,Improvement,Generate Images / Number of Images,"The current ""Number of Images"" setting is limited to a simple quantity selection without considering user intent. Different use cases (e.g., storytelling, video generation, variation exploration) may require more advanced control over how images are generated.",High,,,,"Consider introducing advanced generation modes, such as: (1) Story Mode → generate a sequence of visually connected images, (2) Variation Mode → create multiple diverse outputs from a single prompt, (3) Batch Mode → generate larger sets with controlled variation. This can significantly enhance product value and differentiation."
+RS-119,Mones Ardehniri,Improvement,Improvement,Generate Images / Advanced Content,"The ""Advanced"" section currently contains only resolution settings, which may not justify being hidden under a separate expandable section.",Low,,,,Either move resolution to the main controls (if it's frequently used) or expand the Advanced section with more meaningful controls to increase its value.
+RS-121,Mones Ardehniri,Improvement,Improvement,Product Description Field,"The input field does not provide examples or guidance on what kind of description is expected (e.g., short vs detailed, format, tone).",Medium,,,,Add placeholder examples or helper text to guide users.
+RS-123,Mones Ardehniri,Improvement,Improvement,Number of Concepts Slider,"Similar to image count, using a slider for selecting number of concepts is not very precise or user-friendly.",Medium,,,,Replace with stepper (+/-) and numeric input for better control.
+RS-124,Mones Ardehniri,Improvement,Improvement,Generate Concepts / Product Description,There is no indication of minimum or maximum character limits for the product description field. Users may not know how much detail is required or allowed.,Medium,,,,"Add character limits and a visible counter (e.g., ""0/300"") to guide users and prevent input errors."
+RS-125,Mones Ardehniri,Improvement,Improvement,Generate Video / Empty State,The video generation history section is empty without any examples or preview of generated videos. Users cannot understand what kind of output to expect.,High,,,,Showing sample videos or demo outputs would help users understand capabilities and increase engagement.
+RS-127,Mones Ardehniri,Improvement,Improvement,Aspect Ratio Selection,"The aspect ratio options are clear but lack context about when to use each (e.g., social media vs cinematic).",Medium,,Yes,,"Cross-tester: overlaps similar item(s) from other testers. Add labels or hints like ""Instagram"", ""YouTube"", etc."
+RS-129,Mones Ardehniri,Improvement,Improvement,Source Image Section,"The ""Source Image (Optional – Image-to-Video)"" feature is not clearly explained. Users may not understand how it affects the generated video.",Medium,,Yes,,"Cross-tester: overlaps similar item(s) from other testers. Add explanation like: ""Animate an existing image into a video""."
+RS-130,Mones Ardehniri,Improvement,Improvement,Missing Workflow Guidance,There is no clear explanation of the overall process (prompt → generate → result → edit/use).,Medium,,,,Add onboarding or step-by-step guidance for first-time users.
+RS-131,Mones Ardehniri,Improvement,Improvement,Consistency with Image Generation,The video generation flow is similar to image generation but lacks consistency in guidance and helper elements.,Medium,,,,Align UX patterns across image and video flows for consistency.
+RS-132,Mones Ardehniri,Improvement,Improvement,Hook Generator / Entry Barrier,"In the Hook Generator, users are required to upload images before understanding what kind of hooks will be generated.",Medium,,,,Show sample hooks or outputs before requiring input.
+RS-134,Mones Ardehniri,Improvement,Improvement,Hook Generator / Empty State,"The hook history section is empty with no examples, making it unclear what the output will look like.",High,,,,Show sample hooks or templates to guide users.
+RS-138,Mones Ardehniri,Improvement,Improvement,Hook Generator / Video Prompts Section,"The ""Video Prompts (0/20)"" section does not provide enough guidance on how prompts should be structured or how multiple prompts will be used.",Medium,,,,"Add examples and explanation (e.g., ""Each prompt generates one hook variation"")."
+RS-141,Mones Ardehniri,Improvement,Improvement,Hook Generator / Lack of Structured Workflow,The screen presents multiple advanced options at once without guiding the user step-by-step.,High,,,,Consider structuring as a guided flow (Step 1: Input → Step 2: Enhance → Step 3: Generate).
+RS-142,Mones Ardehniri,Improvement,Improvement,Video Mixer / Empty State,The Video Library section is empty and does not provide examples or guidance on what kind of videos should be imported.,Medium,,,,Add sample videos or placeholder examples to help users understand expected input.
+RS-145,Mones Ardehniri,Improvement,Improvement,Video Mixer / Drag & Drop Interaction,"The ""Drop videos here"" areas are visible, but there is no guidance on how many videos should be added or what happens after dropping them.",High,,,,"Add hints like ""Add multiple clips to generate variations""."
+RS-148,Mones Ardehniri,Improvement,Improvement,Video Mixer / Empty Workflow State,"The pipeline is empty by default, and there is no guided starting point or step-by-step instruction.",High,,,,Add guided onboarding (Step 1: Upload → Step 2: Assign → Step 3: Generate).
+RS-149,Mones Ardehniri,Improvement,Improvement,Video Mixer / Naming Pattern,"The naming pattern is shown in a technical format, which may not be easily understandable for non-technical users.",High,,,,Provide example output names or simplified explanation.
+RS-151,Mones Ardehniri,Improvement,Improvement,Subtitles / Empty State,The screen is mostly empty initially and does not provide examples or previews of subtitle outputs.,Medium,,,,Show sample subtitles or preview to help users understand expected results.
+RS-152,Mones Ardehniri,Improvement,Improvement,Upload Ads / Empty State,"The screen appears mostly empty with multiple dropdown fields, but no guidance on how to start or what the required steps are.",Medium,,,,"Add onboarding or step-by-step guidance (e.g., Step 1: Select account → Step 2: Create ad)."
+AH_I01,Raz Muhammad (AH),Improvement,Improvement,,Prompt Enhancement options in Images are not explained; beginners may not understand the difference or effect of each option,,,Yes,,
+AH_I02,Raz Muhammad (AH),Improvement,Improvement,,Generate Images and Videos have no progress/loading indicator; users may think system is not responding. Adding an estimated wait time or progress spinner would improve UX (AH_I05 merged here).,,,Yes,,AH_I05 merged: same suggestion from same tester (spinner / estimated wait time).
+AH_I03,Raz Muhammad (AH),Improvement,Improvement,,"Aspect Ratio options (1:1, 16:9, 9:16) are not clearly described; users might not know how output changes",,,,,
+AH_I04,Raz Muhammad (AH),Improvement,Improvement,,Source Image upload for videos is optional but unclear; users may not understand its effect,,,,,
+TD_101,Thomas Duringer,Improvement,Improvement,Landing Page,"Description:
+The page lacks trust signals such as testimonials, company information, or security indicators.
+
+Type:
+Improvement
+
+Impact:
+High
+
+Notes:
+Users may hesitate to create an account without understanding who is behind the product.",High,,,,
+TD_102,Thomas Duringer,Improvement,Improvement,Landing Page,"Date: 07/04/2026
+Feature: Sign Up Form
+
+Bug Description:
+The form accepts clearly invalid input (e.g. special characters in name fields and invalid email format) without showing any validation errors.
+
+Steps to Reproduce:
+1. Enter invalid characters in ""Last Name"" (e.g. Duringer21%)
+2. Enter invalid email format (e.g. 1%343@4!.com223)
+
+
+Expected Result:
+The system should display validation errors and prevent submission
+
+Actual Result:
+No visible validation feedback is shown (or submission proceeds)
+
+Reproducibility:
+Always",High,,,,
+TD_103,Thomas Duringer,Improvement,Improvement,Landing Page,"Feature: Sign Up Form
+
+Description:
+The email field appears to allow clearly invalid formats at input stage, including invalid characters and extra characters after the domain.
+
+Type:
+Improvement
+
+Impact:
+High
+
+Notes:
+At minimum, stronger validation feedback would improve trust and reduce bad submissions.",High,,,,
+TD_118,Thomas Duringer,Improvement,Improvement,Bulk Edit,"Description:
+The text overlay box cannot be resized vertically (height-only). It is only possible to scale proportionally or adjust width, which limits layout flexibility.
+
+Type:
+Improvement
+
+Impact:
+Medium
+
+Notes:
+Allowing independent height adjustment would make it easier to control text layout without affecting width or overall scaling.
+This makes it difficult to optimize text positioning, especially for multi-line content or vertical layouts.",High,,,https://prnt.sc/--hNpdJHa7M4,
+TD_GF_1,Thomas Duringer,Improvement,Improvement,Generate Images / Video,"Model selection requires trial-and-error. Adding labels like ""Best quality"", ""Fastest"", ""Recommended"" would help users choose without guessing.",High,,Yes,,"From general feedback file. Cross-references JP_I01, JP_I15."
+TD_GF_2,Thomas Duringer,Improvement,Improvement,General / Onboarding,"Add a Help/FAQ section with short feature explanations, example use cases, and demo videos. Low effort, high impact for new users.",High,,Yes,,From general feedback file. Cross-references JP_I29.
+yb_I03,Yunus,Improvement,Improvement,Profile section,I think the use of numbers in first and middle names should be eliminated.,High,,,https://frontend-production-111c.up.railway.app/settings?tab=profile,
+yb_I04,Yunus,Improvement,Improvement,Profile section,I've seen many popular websites that don't have an email change field.,Low,,,https://frontend-production-111c.up.railway.app/settings?tab=profile,
+yb_I05,Yunus,Improvement,Improvement,Setting (drive sync),The drive import guide doesn't look good when you start scaling down from 942 px.,Medium,,,https://frontend-production-111c.up.railway.app/settings?tab=drive-sync,
